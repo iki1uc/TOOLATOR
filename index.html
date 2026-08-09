@@ -2,137 +2,127 @@
 <html lang="de">
 <head>
 <meta charset="UTF-8">
-<title>ORGA — AUTO‑SEARCH‑SIM</title>
+<title>IKI1UC · ALLERMANN · ALLXALL · MASTER-INDEX</title>
 
 <style>
-  body { background:#000; color:#0f0; font-family:Consolas; padding:20px; }
-  .box { border:1px solid #0f0; padding:15px; margin-bottom:20px; }
-  h2 { margin-top:0; }
-  .state { color:#6cf; }
+body { background:#000; color:#0ff; font-family:Consolas, monospace; padding:25px; }
+h1 { color:#6cf; text-shadow:0 0 12px #6cf; text-align:center; margin-bottom:30px; }
+h2 { color:#6cf; margin-top:25px; }
+pre { background:#111; border-left:3px solid #6cf; padding:12px; white-space:pre-wrap; }
+.box { background:#0b0b0b; border:1px solid #222; padding:18px; margin-bottom:25px; border-radius:8px; }
+a { color:#6cf; text-decoration:none; }
+ul { list-style:none; padding:0; }
+li { margin:6px 0; }
 </style>
+
+<script>
+// universeller Loader für jede Datei
+async function load(id, file){
+    try {
+        const txt = await fetch(file).then(r => r.text());
+        document.getElementById(id).textContent = txt;
+    } catch {
+        document.getElementById(id).textContent = "Fehler: Datei nicht gefunden.";
+    }
+}
+</script>
+
 </head>
 
 <body>
 
-<h1>ORGA — AUTO‑SEARCH‑SIM</h1>
+<h1>IKI1UC · ALLERMANN · ALLXALL · MASTER-INDEX</h1>
 
 <div class="box">
-  <h2>AUTO‑GLOBAL</h2>
-  <div>MODE: <span id="mode">–</span></div>
-  <div>READY: <span id="ready">–</span></div>
-  <div>ACTIVE: <span id="active">–</span></div>
+<h2>IDENTITÄT</h2>
+<pre>
+SEE-U wurde ersetzt.
+ALLERMANN-ALLXALL übernimmt.
+Alle Tools aktiv. Alle Räume aktiv.
+IKI1UC vollständig geladen.
+MASTER-KERN aktiv.
+</pre>
 </div>
 
 <div class="box">
-  <h2>SEARCH‑STATE</h2>
-  <div>SEARCH: <span id="search" class="state">–</span></div>
+<h2>API · CORE · SYSTEM</h2>
+<ul>
+  <li><a href="API/APIEngine.html">APIEngine</a></li>
+  <li><a href="API/API-RESPO-CORE.js">RESPO CORE</a></li>
+  <li><a href="API/API-RESPO-PIPE.js">RESPO PIPE</a></li>
+  <li><a href="API/API.system.js">SYSTEM</a></li>
+  <li><a href="API/API.ghost.js">GHOST</a></li>
+  <li><a href="API/API.raw">RAW</a></li>
+  <li><a href="API/API-Fusion-Matrix.html">Fusion Matrix</a></li>
+  <li><a href="API/API-Meta-Drift-Monitor6D.html">Meta Drift 6D</a></li>
+  <li><a href="API/API-NC.sync-Visualizer.html">NC Sync Visualizer</a></li>
+</ul>
 </div>
 
 <div class="box">
-  <h2>Vector‑Stationen</h2>
-  <div>X4: <span id="v-x4">–</span></div>
-  <div>IX: <span id="v-ix">–</span></div>
-  <div>XI: <span id="v-xi">–</span></div>
-  <div>AIR: <span id="v-air">–</span></div>
-  <div>AIV: <span id="v-aiv">–</span></div>
+<h2>LOAD · PIPE · SAVE · AUTO</h2>
+<ul>
+  <li><a href="LOAD/index.html">LOAD</a></li>
+  <li><a href="PIPE/index.html">PIPE</a></li>
+  <li><a href="SAVE/index.html">SAVE</a></li>
+  <li><a href="AUTO/index.html">AUTO</a></li>
+</ul>
 </div>
 
 <div class="box">
-  <h2>Orbit / Pulse / RAW</h2>
-  <div>Orbit: <span id="orbit">–</span></div>
-  <div>Pulse: <span id="pulse">–</span></div>
-  <div>RAW: <span id="raw">–</span></div>
+<h2>TOOLS · PORTS · POOL</h2>
+<ul>
+  <li><a href="EDITport.html">EDITport</a></li>
+  <li><a href="EXport.html">EXport</a></li>
+  <li><a href="IMport.html">IMport</a></li>
+  <li><a href="POOL.js">POOL</a></li>
+  <li><a href="AUTO_POOL 2.0.js">AUTO POOL 2.0</a></li>
+</ul>
 </div>
 
-<script type="module">
+<div class="box">
+<h2>6D · 6E · NC · ALIGN</h2>
+<ul>
+  <li><a href="6D.tech">6D Tech</a></li>
+  <li><a href="6E.tech">6E Tech</a></li>
+  <li><a href="NC.sync">NC Sync</a></li>
+  <li><a href="NCocta.align">NCocta Align</a></li>
+</ul>
+</div>
 
-// ------------------------------------------------------
-// ORGA AUTO‑Bereitschafts‑Kernel
-// ------------------------------------------------------
+<div class="box">
+<h2>RÄUME · ENGINE</h2>
+<ul>
+  <li><a href="LOAD.room">LOAD Room</a></li>
+  <li><a href="SAVE.room">SAVE Room</a></li>
+  <li><a href="RUN.room">RUN Room</a></li>
+  <li><a href="12eallinallout.room">12e ALL-IN-ALL-OUT</a></li>
+</ul>
+</div>
 
-const ORGA_AUTO = {
-  MODE: "AUTO-BEREIT",
-  READY: true,
-  ACTIVE: false,
+<div class="box">
+<h2>IKI1UC PIPE · MASTER-KERN</h2>
+<ul>
+  <li><a href="iki1uc.pipe.index.html">IKI1UC PIPE INDEX</a></li>
+  <li><a href="Master-Kern/index.html">MASTER-KERN</a></li>
+</ul>
+</div>
 
-  VECTOR: {
-    X4: "READY",
-    IX: "READY",
-    XI: "READY",
-    AIR: "READY",
-    AIV: "READY"
-  },
+<div class="box">
+<h2>LIVE · VERIFY</h2>
+<ul>
+  <li><a href="Visualizer.html">Visualizer</a></li>
+  <li><a href="verify.html">Verify</a></li>
+</ul>
+</div>
 
-  ORBIT: "READY",
-  PULSE: "READY",
-  RAW: "READY"
-};
-
-// ------------------------------------------------------
-// SEARCH‑SIM (3‑Zustände)
-// ------------------------------------------------------
-
-const SEARCH_STATES = ["FOUND", "MISS", "FAIL"];
-let searchPos = 0;
-
-// ------------------------------------------------------
-// VECTOR‑SIM (5‑Zustände)
-// ------------------------------------------------------
-
-const VECTOR_KEYS = ["X4", "IX", "XI", "AIR", "AIV"];
-let vectorPos = 0;
-
-// ------------------------------------------------------
-// ORBIT / PULSE / RAW‑Sim
-// ------------------------------------------------------
-
-let pulseTick = 0;
-
-// ------------------------------------------------------
-// UPDATE‑LOOP
-// ------------------------------------------------------
-
-function updateSim() {
-
-  // SEARCH‑STATE rotieren
-  const searchState = SEARCH_STATES[searchPos];
-  document.getElementById("search").innerText = searchState;
-  searchPos = (searchPos + 1) % SEARCH_STATES.length;
-
-  // VECTOR‑STATE rotieren
-  const vectorKey = VECTOR_KEYS[vectorPos];
-  ORGA_AUTO.VECTOR[vectorKey] = searchState;
-  vectorPos = (vectorPos + 1) % VECTOR_KEYS.length;
-
-  // ORBIT / PULSE / RAW simulieren
-  pulseTick++;
-  ORGA_AUTO.ORBIT = pulseTick % 2 === 0 ? "ORBIT‑SYNC" : "ORBIT‑DRIFT";
-  ORGA_AUTO.PULSE = pulseTick % 3 === 0 ? "PULSE‑X" : "PULSE‑O";
-  ORGA_AUTO.RAW   = pulseTick % 5 === 0 ? "RAW‑FLOW" : "RAW‑IDLE";
-
-  // Ausgabe aktualisieren
-  document.getElementById("mode").innerText = ORGA_AUTO.MODE;
-  document.getElementById("ready").innerText = ORGA_AUTO.READY;
-  document.getElementById("active").innerText = ORGA_AUTO.ACTIVE;
-
-  document.getElementById("v-x4").innerText = ORGA_AUTO.VECTOR.X4;
-  document.getElementById("v-ix").innerText = ORGA_AUTO.VECTOR.IX;
-  document.getElementById("v-xi").innerText = ORGA_AUTO.VECTOR.XI;
-  document.getElementById("v-air").innerText = ORGA_AUTO.VECTOR.AIR;
-  document.getElementById("v-aiv").innerText = ORGA_AUTO.VECTOR.AIV;
-
-  document.getElementById("orbit").innerText = ORGA_AUTO.ORBIT;
-  document.getElementById("pulse").innerText = ORGA_AUTO.PULSE;
-  document.getElementById("raw").innerText = ORGA_AUTO.RAW;
-}
-
-// ------------------------------------------------------
-// LOOP starten
-// ------------------------------------------------------
-
-setInterval(updateSim, 600);
-
+<div class="box">
+<h2>ALLXALL · LADEN</h2>
+<pre id="allxall_load">lade…</pre>
+<script>
+load("allxall_load", "README.md");
 </script>
+</div>
 
 </body>
 </html>
